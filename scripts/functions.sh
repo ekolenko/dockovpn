@@ -81,7 +81,7 @@ yes
 EOF
     easyrsa --days=$CRL_DAYS gen-crl
 
-    cp /opt/Dockovpn_data/pki/crl.pem /etc/openvpn
+    cp /opt/dockovpn_data/pki/crl.pem /etc/openvpn
 
     cd "$APP_INSTALL_PATH"
 }
